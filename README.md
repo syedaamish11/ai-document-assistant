@@ -2,10 +2,9 @@
 
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=flat&logo=python&logoColor=white)](https://python.org)
 [![Topic](https://img.shields.io/badge/Focus-RAG_%7C_NLP_%7C_Vector_Search-blue)](#)
-[![Tests](https://img.shields.io/badge/Tests-Passing-success?style=flat&logo=githubactions&logoColor=white)](#)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-An intelligent Retrieval-Augmented Generation (**RAG**) document assistant built in Python. It parses domain documents (PDFs, Markdown, & raw text), splits them into semantic overlapping chunks, indexes them into a high-dimensional vector space, and accurately retrieves grounded context to answer user queries with verifiable citations.
+An intelligent Retrieval-Augmented Generation (**RAG**) document assistant built in Python. It parses domain documents (PDFs, Markdown, & raw text), splits them into overlapping chunks, indexes them into a high-dimensional vector space, and accurately retrieves grounded context to answer user queries with verifiable citations.
 
 ---
 
@@ -15,10 +14,10 @@ An intelligent Retrieval-Augmented Generation (**RAG**) document assistant built
  [Raw Documents] (PDF / Markdown / TXT)
         │
         ▼
- [Document Loader & Chunker] ───► Sliding-window semantic chunking with overlap
+ [Document Loader & Chunker] ───► Sliding-window chunking with overlap
         │
         ▼
- [Vector Index & TF-IDF Embeddings] ───► In-memory vector store & index serialization
+ [Vector Index & TF-IDF vectors] ───► In-memory vector store & index serialization
         │
         ▼
  [User Query] ───► [Cosine Similarity Retrieval] ───► [Top-K Context] ───► [Answer Synthesis]
@@ -30,7 +29,7 @@ An intelligent Retrieval-Augmented Generation (**RAG**) document assistant built
 
 - **Multi-Format Document Processing**: Supports `.txt`, `.md`, and `.pdf` files.
 - **Directory Ingestion**: Batch load entire document repositories via `load_directory()`.
-- **Semantic Sliding Chunker**: Splits long documents with customizable token overlap to preserve context across boundaries.
+- **Sliding-Window Chunker**: Splits long documents with customizable token overlap to preserve context across boundaries.
 - **In-Memory Vector Search**: Fast cosine similarity retrieval without mandatory third-party cloud API keys or vendor lock-in.
 - **Index Persistence**: Export and reload pre-computed vector indices to/from JSON (`save_index` / `load_index`).
 - **Interactive CLI & Automated Tests**: Real-time terminal interface and comprehensive `unittest` test suite.
