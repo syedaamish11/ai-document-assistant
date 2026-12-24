@@ -80,7 +80,7 @@ ai-document-assistant/
 
 ## 🛠️ Tech Stack
 - **Language**: Python 3.9+
-- **Techniques**: Retrieval-Augmented Generation (RAG), Vector Embeddings, Cosine Similarity, TF-IDF
+- **Techniques**: Retrieval-Augmented Generation (RAG), TF-IDF vectors, Cosine Similarity
 - **Libraries**: `pypdf`, `numpy`, `python-dotenv`, `rich`
 
 ---
